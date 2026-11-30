@@ -1,6 +1,6 @@
 """ZKTeco / ZK standalone (pull) protocol client. Standard library only."""
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 from .driver import ZkDriver
 from .exceptions import (
