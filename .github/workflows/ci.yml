@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python: ["3.8", "3.9", "3.10", "3.11", "3.12", "3.13", "3.14", "3.15"]
+        python: ["3.10", "3.11", "3.12", "3.13", "3.14", "3.15"]
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -27,12 +27,16 @@ jobs:
         working-directory: src
         run: python -m unittest discover -s th_zk/tests -t . -v
 
-  # setup-python no longer ships 3.7 for current runners, and Odoo 16.0
-  # still allows it, so run it in the official image.
-  test-py37:
-    name: Python 3.7
+  # setup-python no longer ships these for current runners, and Odoo 16.0
+  # still allows them, so run them in the official images.
+  test-eol:
+    name: Python ${{ matrix.python }}
     runs-on: ubuntu-latest
-    container: python:3.7-slim
+    container: python:${{ matrix.python }}-slim
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.7", "3.8", "3.9"]
     steps:
       - uses: actions/checkout@v5
       - name: Unit tests
