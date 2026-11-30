@@ -11,9 +11,36 @@ pip install techhive-zkteco
 
 The import name is `th_zk`.
 
-It is the client inside TechHive's
-[ZKTeco Attendance Sync](https://github.com/techhive-solutions/zkteco-attendance-sync)
-module for Odoo, published on its own.
+## Using Odoo? Skip the code
+
+This client powers **ZKTeco Attendance Sync**, TechHive's app for Odoo. It
+brings every punch from your ZKTeco devices into Odoo Attendances with no
+code to write:
+
+- **Every device, one timeline**: check in on one device and out on
+  another, and get one attendance, not two.
+- **Three pairing modes** per company: the device's own in/out state,
+  alternate in and out, or first and last punch of the day.
+- **Hand corrections stay**: once someone edits a device attendance, the
+  sync never changes it again.
+- **People mapped, nobody dropped**: device users are matched to employees,
+  and punches from unmapped people wait for you to map them.
+- **Enroll once, use everywhere**: copy users and fingerprint templates
+  across devices, and remove leavers from every device on departure.
+- **Offline alerts**, a time zone per device, a one-click clock sync, and a
+  history of every sync.
+
+Get it on the Odoo Apps store for
+[Odoo 19.0](https://apps.odoo.com/apps/modules/19.0/th_biometric_attendance),
+[18.0](https://apps.odoo.com/apps/modules/18.0/th_biometric_attendance),
+[17.0](https://apps.odoo.com/apps/modules/17.0/th_biometric_attendance) or
+[16.0](https://apps.odoo.com/apps/modules/16.0/th_biometric_attendance).
+More on the app:
+[github.com/techhive-solutions/zkteco-attendance-sync](https://github.com/techhive-solutions/zkteco-attendance-sync).
+
+Built by [TechHive Solutions](https://techhivesolutions.com), Odoo developers
+and integrators. Need ZKTeco devices connected to something else, or a custom
+Odoo integration? [Get in touch](https://techhivesolutions.com).
 
 ## What it does
 
