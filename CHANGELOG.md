@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (unreleased)
+## 1.0.0 (2026-11-30)
 
 First release on PyPI. The client is the one bundled in TechHive's
 [ZKTeco Attendance Sync](https://github.com/techhive-solutions/zkteco-attendance-sync)
