@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "techhive-zkteco"
+dynamic = ["version"]
+description = "Pure-Python client for ZKTeco / ZK biometric attendance devices: attendance logs, users, fingerprint templates, clock and live events."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "TechHive Solutions" }]
+requires-python = ">=3.7"
+dependencies = []
+keywords = ["zkteco", "zk", "biometric", "attendance", "fingerprint", "time-clock"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: System :: Hardware",
+    "Topic :: Office/Business",
+]
+
+[project.urls]
+Homepage = "https://github.com/techhive-solutions/techhive-zkteco"
+Source = "https://github.com/techhive-solutions/techhive-zkteco"
+Changelog = "https://github.com/techhive-solutions/techhive-zkteco/blob/main/CHANGELOG.md"
+Issues = "https://github.com/techhive-solutions/techhive-zkteco/issues"
+
+[tool.hatch.version]
+path = "src/th_zk/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/th_zk"]
+exclude = ["src/th_zk/tests"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/th_zk", "README.md", "CHANGELOG.md", "LICENSE"]
